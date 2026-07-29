@@ -1,0 +1,56 @@
+.active{
+    border: 1px solid red;
+    padding: 25px;
+    font-size: 30px;
+    color: purple;
+
+}
+
+.card img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    
+
+}
+.card{
+    float: right;
+    padding: 20px;
+    width: 200px;
+     border-radius: 10px;
+    box-shadow: 0 0 10px 10px rgba(0, 0, 0, 0.3);
+    margin-top: 40px;
+    display: none;
+ 
+}
+.fa-user{
+    float: right;
+    cursor: pointer;
+    font-size: 30px;
+}
+.dadir{
+    display: block;
+}
+.baba{
+  background-color: red;
+   
+}
+
+.hamza{
+    background-color: black;
+}
+.ahmad{
+    font-size: 60px;
+}
+
+
+
+.jaja{
+    display: none;
+}
+
+.guuled{
+    background-color: red;
+}
+
+
